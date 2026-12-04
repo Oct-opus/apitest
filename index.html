@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大模型价格可视化面板</title>
+<link rel="stylesheet" href="css/style.css">
+<base target="_blank">
+</head>
+<body>
+<div class="page">
+
+  <!-- ========== 模块一：模型 API 价格总览 ========== -->
+  <section class="module" id="module-pricing">
+    <header class="module-header">
+      <h1>大模型 API 价格总览</h1>
+      <label class="promo-toggle">
+        <input type="checkbox" id="promoToggle">
+        <span>显示限时折扣价</span>
+      </label>
+    </header>
+
+    <!-- 筛选栏：缓存模式 + 品牌 + 模型 -->
+    <div class="filter-bar">
+      <div class="filter-group">
+        <span class="filter-title">缓存模式</span>
+        <div class="filter-options">
+          <select id="cacheModeSel" title="仅影响标注了显式/隐式的模型；未标注的模型始终显示">
+            <option value="隐式" selected>隐式（默认）</option>
+            <option value="显式">显式</option>
+            <option value="all">全部</option>
+          </select>
+          <span class="filter-hint">未标注显式/隐式的模型不受此项影响，始终显示</span>
+        </div>
+      </div>
+      <div class="filter-group">
+        <span class="filter-title">品牌（多选）</span>
+        <div class="filter-options" id="brandFilters"></div>
+      </div>
+      <div class="filter-group">
+        <span class="filter-title">模型（多选）</span>
+        <div class="filter-options" id="modelFilters"></div>
+      </div>
+    </div>
+
+    <!-- 热力图 -->
+    <div class="chart-block">
+      <h2>价格热力图 <small>（悬停查看详情，点击标签可固定浮窗）</small></h2>
+      <div class="table-wrap">
+        <table class="heatmap" id="heatmap"></table>
+      </div>
+      <p class="footnote" id="heatmapFoot"></p>
+    </div>
+
+    <!-- 柱状图 -->
+    <div class="chart-block">
+      <h2>价格柱状图 <small>（维度可切换，阶梯在同一条柱内分段显示）</small></h2>
+      <div class="bar-toolbar">
+        <label for="barDim">维度：</label>
+        <select id="barDim"></select>
+        <div class="legend" id="brandLegend"></div>
+      </div>
+      <div class="barchart" id="barchart"></div>
+      <p class="footnote" id="barFoot"></p>
+    </div>
+  </section>
+
+  <!-- ========== 模块二：订阅套餐总览 ========== -->
+  <section class="module" id="module-plans">
+    <header class="module-header">
+      <h1>订阅套餐总览</h1>
+      <label class="promo-toggle">
+        <input type="checkbox" id="planPromoToggle">
+        <span>显示限时折扣价</span>
+      </label>
+    </header>
+
+    <!-- 筛选栏：品牌 + 类型 多选（套餐数据无模型维度） -->
+    <div class="filter-bar">
+      <div class="filter-group">
+        <span class="filter-title">品牌（多选）</span>
+        <div class="filter-options" id="planBrandFilters"></div>
+      </div>
+      <div class="filter-group">
+        <span class="filter-title">类型（多选）</span>
+        <div class="filter-options" id="planTypeFilters"></div>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table class="plan-table" id="planTable"></table>
+    </div>
+    <p class="footnote" id="planFoot"></p>
+  </section>
+
+</div>
+
+<div class="tooltip" id="tooltip" hidden></div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
