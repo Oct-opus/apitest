@@ -1,0 +1,814 @@
+[
+  {
+    "id": 1,
+    "brand_code": "智谱",
+    "brand_name": "智谱",
+    "model_name": "GLM-5.3",
+    "series_name": "GLM",
+    "cache_mode": "",
+    "context_len": "1M",
+    "pricing": [
+      {
+        "input_range": null,
+        "time_slot": null,
+        "input": 8.0,
+        "output": 28.0,
+        "cache_hit": 2.0,
+        "cache_storage": 0.0,
+        "cache_write_5min": 8.0,
+        "cache_write_1h": null,
+        "note": "缓存存储限时免费"
+      }
+    ],
+    "promo": []
+  },
+  {
+    "id": 2,
+    "brand_code": "智谱",
+    "brand_name": "智谱",
+    "model_name": "GLM-5.3-Flash",
+    "series_name": "GLM",
+    "cache_mode": "",
+    "context_len": "1M",
+    "pricing": [
+      {
+        "input_range": null,
+        "time_slot": null,
+        "input": 0.8,
+        "output": 2.8,
+        "cache_hit": 0.23,
+        "cache_storage": 0.0,
+        "cache_write_5min": 0.8,
+        "cache_write_1h": null,
+        "note": "缓存存储限时免费"
+      }
+    ],
+    "promo": []
+  },
+  {
+    "id": 3,
+    "brand_code": "智谱",
+    "brand_name": "智谱",
+    "model_name": "GLM-5.3-FlashX",
+    "series_name": "GLM",
+    "cache_mode": "",
+    "context_len": "1M",
+    "pricing": [
+      {
+        "input_range": null,
+        "time_slot": null,
+        "input": 2.0,
+        "output": 7.0,
+        "cache_hit": 0.57,
+        "cache_storage": 0.0,
+        "cache_write_5min": 2.0,
+        "cache_write_1h": null,
+        "note": "缓存存储限时免费"
+      }
+    ],
+    "promo": []
+  },
+  {
+    "id": 4,
+    "brand_code": "阿里",
+    "brand_name": "阿里",
+    "model_name": "qwen4-max",
+    "series_name": "Qwen",
+    "cache_mode": "",
+    "context_len": "1M",
+    "pricing": [
+      {
+        "input_range": null,
+        "time_slot": null,
+        "input": 10.0,
+        "output": 30.0,
+        "cache_hit": 0.5,
+        "cache_storage": 0.0,
+        "cache_write_5min": 12.5,
+        "cache_write_1h": 20.0,
+        "note": "缓存存储不计费"
+      }
+    ],
+    "promo": []
+  },
+  {
+    "id": 5,
+    "brand_code": "阿里",
+    "brand_name": "阿里",
+    "model_name": "qwen3.8-max",
+    "series_name": "Qwen",
+    "cache_mode": "隐式",
+    "context_len": "1M",
+    "pricing": [
+      {
+        "input_range": null,
+        "time_slot": null,
+        "input": 12.0,
+        "output": 36.0,
+        "cache_hit": 1.5,
+        "cache_storage": 0.0,
+        "cache_write_5min": 15.0,
+        "cache_write_1h": null,
+        "note": "原表未解释定义；仅缓存命中价与显式不同"
+      }
+    ],
+    "promo": []
+  },
+  {
+    "id": 6,
+    "brand_code": "阿里",
+    "brand_name": "阿里",
+    "model_name": "qwen3.8-max",
+    "series_name": "Qwen",
+    "cache_mode": "显式",
+    "context_len": "1M",
+    "pricing": [
+      {
+        "input_range": null,
+        "time_slot": null,
+        "input": 12.0,
+        "output": 36.0,
+        "cache_hit": 1.0,
+        "cache_storage": 0.0,
+        "cache_write_5min": 15.0,
+        "cache_write_1h": null,
+        "note": "原表未解释定义；仅缓存命中价与隐式不同"
+      }
+    ],
+    "promo": []
+  },
+  {
+    "id": 7,
+    "brand_code": "阿里",
+    "brand_name": "阿里",
+    "model_name": "qwen3.8-flash",
+    "series_name": "Qwen",
+    "cache_mode": "",
+    "context_len": "1M",
+    "pricing": [
+      {
+        "input_range": null,
+        "time_slot": null,
+        "input": 0.8,
+        "output": 2.7,
+        "cache_hit": 0.1,
+        "cache_storage": 0.0,
+        "cache_write_5min": 1.25,
+        "cache_write_1h": null,
+        "note": "缓存存储不计费"
+      }
+    ],
+    "promo": []
+  },
+  {
+    "id": 8,
+    "brand_code": "阿里",
+    "brand_name": "阿里",
+    "model_name": "qwen3.7-max",
+    "series_name": "Qwen",
+    "cache_mode": "隐式",
+    "context_len": "1M",
+    "pricing": [
+      {
+        "input_range": null,
+        "time_slot": null,
+        "input": 12.0,
+        "output": 36.0,
+        "cache_hit": 2.4,
+        "cache_storage": 0.0,
+        "cache_write_5min": 15.0,
+        "cache_write_1h": null,
+        "note": "缓存存储不计费"
+      }
+    ],
+    "promo": []
+  },
+  {
+    "id": 9,
+    "brand_code": "阿里",
+    "brand_name": "阿里",
+    "model_name": "qwen3.7-plus",
+    "series_name": "Qwen",
+    "cache_mode": "隐式",
+    "context_len": "1M",
+    "pricing": [
+      {
+        "input_range": "输入<=256k",
+        "time_slot": null,
+        "input": 2.0,
+        "output": 8.0,
+        "cache_hit": 0.4,
+        "cache_storage": 0.0,
+        "cache_write_5min": 2.5,
+        "cache_write_1h": null,
+        "note": "缓存存储不计费"
+      },
+      {
+        "input_range": "256k<输入<=1m",
+        "time_slot": null,
+        "input": 6.0,
+        "output": 24.0,
+        "cache_hit": 1.2,
+        "cache_storage": 0.0,
+        "cache_write_5min": 7.5,
+        "cache_write_1h": null,
+        "note": "缓存存储不计费"
+      }
+    ],
+    "promo": [
+      {
+        "input_range": "输入<=256k",
+        "time_slot": null,
+        "input": 1.6,
+        "output": 6.4,
+        "cache_hit": 0.32,
+        "cache_storage": 0.0,
+        "cache_write_5min": 2.0,
+        "cache_write_1h": null,
+        "promo_label": "限时活动价",
+        "promo_start": null,
+        "promo_end": null,
+        "remark": "仅优惠展示"
+      },
+      {
+        "input_range": "256k<输入<=1m",
+        "time_slot": null,
+        "input": 4.8,
+        "output": 19.2,
+        "cache_hit": 0.96,
+        "cache_storage": 0.0,
+        "cache_write_5min": 6.0,
+        "cache_write_1h": null,
+        "promo_label": "限时活动价",
+        "promo_start": null,
+        "promo_end": null,
+        "remark": "仅优惠展示"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "brand_code": "阿里",
+    "brand_name": "阿里",
+    "model_name": "qwen3.7-flash",
+    "series_name": "Qwen",
+    "cache_mode": "隐式",
+    "context_len": "1M",
+    "pricing": [
+      {
+        "input_range": "输入<=32k",
+        "time_slot": null,
+        "input": 0.2,
+        "output": 0.8,
+        "cache_hit": 0.04,
+        "cache_storage": 0.0,
+        "cache_write_5min": 0.25,
+        "cache_write_1h": null,
+        "note": "缓存存储不计费"
+      },
+      {
+        "input_range": "32k<输入<=256k",
+        "time_slot": null,
+        "input": 0.6,
+        "output": 2.4,
+        "cache_hit": 0.12,
+        "cache_storage": 0.0,
+        "cache_write_5min": 0.75,
+        "cache_write_1h": null,
+        "note": "缓存存储不计费"
+      },
+      {
+        "input_range": "256k<输入<=1m",
+        "time_slot": null,
+        "input": 1.2,
+        "output": 4.8,
+        "cache_hit": 0.24,
+        "cache_storage": 0.0,
+        "cache_write_5min": 1.5,
+        "cache_write_1h": null,
+        "note": "缓存存储不计费"
+      }
+    ],
+    "promo": []
+  },
+  {
+    "id": 26,
+    "brand_code": "阿里",
+    "brand_name": "阿里",
+    "model_name": "qwen3.7-max",
+    "series_name": "Qwen",
+    "cache_mode": "显式",
+    "context_len": "1M",
+    "pricing": [
+      {
+        "input_range": null,
+        "time_slot": null,
+        "input": 12.0,
+        "output": 36.0,
+        "cache_hit": 1.2,
+        "cache_storage": 0.0,
+        "cache_write_5min": 15.0,
+        "cache_write_1h": null,
+        "note": "缓存存储不计费"
+      }
+    ],
+    "promo": []
+  },
+  {
+    "id": 27,
+    "brand_code": "阿里",
+    "brand_name": "阿里",
+    "model_name": "qwen3.7-plus",
+    "series_name": "Qwen",
+    "cache_mode": "显式",
+    "context_len": "1M",
+    "pricing": [
+      {
+        "input_range": "输入<=256k",
+        "time_slot": null,
+        "input": 2.0,
+        "output": 8.0,
+        "cache_hit": 0.2,
+        "cache_storage": 0.0,
+        "cache_write_5min": 2.5,
+        "cache_write_1h": null,
+        "note": "缓存存储不计费"
+      },
+      {
+        "input_range": "256k<输入<=1m",
+        "time_slot": null,
+        "input": 6.0,
+        "output": 24.0,
+        "cache_hit": 0.6,
+        "cache_storage": 0.0,
+        "cache_write_5min": 7.5,
+        "cache_write_1h": null,
+        "note": "缓存存储不计费"
+      }
+    ],
+    "promo": [
+      {
+        "input_range": "输入<=256k",
+        "time_slot": null,
+        "input": 1.6,
+        "output": 6.4,
+        "cache_hit": 0.16,
+        "cache_storage": 0.0,
+        "cache_write_5min": 2.0,
+        "cache_write_1h": null,
+        "promo_label": "限时活动价",
+        "promo_start": null,
+        "promo_end": null,
+        "remark": "仅优惠展示"
+      },
+      {
+        "input_range": "256k<输入<=1m",
+        "time_slot": null,
+        "input": 4.8,
+        "output": 19.2,
+        "cache_hit": 0.48,
+        "cache_storage": 0.0,
+        "cache_write_5min": 6.0,
+        "cache_write_1h": null,
+        "promo_label": "限时活动价",
+        "promo_start": null,
+        "promo_end": null,
+        "remark": "仅优惠展示"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "brand_code": "阿里",
+    "brand_name": "阿里",
+    "model_name": "qwen3.7-flash",
+    "series_name": "Qwen",
+    "cache_mode": "显式",
+    "context_len": "1M",
+    "pricing": [
+      {
+        "input_range": "输入<=32k",
+        "time_slot": null,
+        "input": 0.2,
+        "output": 0.8,
+        "cache_hit": 0.02,
+        "cache_storage": 0.0,
+        "cache_write_5min": 0.25,
+        "cache_write_1h": null,
+        "note": "缓存存储不计费"
+      },
+      {
+        "input_range": "32k<输入<=256k",
+        "time_slot": null,
+        "input": 0.6,
+        "output": 2.4,
+        "cache_hit": 0.06,
+        "cache_storage": 0.0,
+        "cache_write_5min": 0.75,
+        "cache_write_1h": null,
+        "note": "缓存存储不计费"
+      },
+      {
+        "input_range": "256k<输入<=1m",
+        "time_slot": null,
+        "input": 1.2,
+        "output": 4.8,
+        "cache_hit": 0.12,
+        "cache_storage": 0.0,
+        "cache_write_5min": 1.5,
+        "cache_write_1h": null,
+        "note": "缓存存储不计费"
+      }
+    ],
+    "promo": []
+  },
+  {
+    "id": 11,
+    "brand_code": "字节",
+    "brand_name": "字节",
+    "model_name": "doubao-seed-2.1-pro",
+    "series_name": "Doubao",
+    "cache_mode": "",
+    "context_len": "1M",
+    "pricing": [
+      {
+        "input_range": null,
+        "time_slot": null,
+        "input": 6.0,
+        "output": 30.0,
+        "cache_hit": 1.2,
+        "cache_storage": 0.017,
+        "cache_write_5min": 6.0,
+        "cache_write_1h": null,
+        "note": null
+      }
+    ],
+    "promo": []
+  },
+  {
+    "id": 12,
+    "brand_code": "字节",
+    "brand_name": "字节",
+    "model_name": "doubao-seed-2.1-turbo",
+    "series_name": "Doubao",
+    "cache_mode": "",
+    "context_len": "256K",
+    "pricing": [
+      {
+        "input_range": null,
+        "time_slot": null,
+        "input": 3.0,
+        "output": 15.0,
+        "cache_hit": 0.6,
+        "cache_storage": 0.017,
+        "cache_write_5min": 3.0,
+        "cache_write_1h": null,
+        "note": null
+      }
+    ],
+    "promo": []
+  },
+  {
+    "id": 15,
+    "brand_code": "月之暗面",
+    "brand_name": "月之暗面",
+    "model_name": "kimi-k3.1-pro",
+    "series_name": "Kimi",
+    "cache_mode": "",
+    "context_len": "1M",
+    "pricing": [
+      {
+        "input_range": null,
+        "time_slot": null,
+        "input": 13.0,
+        "output": 68.0,
+        "cache_hit": 1.3,
+        "cache_storage": 13.0,
+        "cache_write_5min": 13.0,
+        "cache_write_1h": 26.0,
+        "note": null
+      }
+    ],
+    "promo": []
+  },
+  {
+    "id": 16,
+    "brand_code": "月之暗面",
+    "brand_name": "月之暗面",
+    "model_name": "kimi-k3.1-pro-highspeed",
+    "series_name": "Kimi",
+    "cache_mode": "",
+    "context_len": "1M",
+    "pricing": [
+      {
+        "input_range": null,
+        "time_slot": null,
+        "input": 26.0,
+        "output": 136.0,
+        "cache_hit": 1.3,
+        "cache_storage": 26.0,
+        "cache_write_5min": 26.0,
+        "cache_write_1h": 52.0,
+        "note": null
+      }
+    ],
+    "promo": []
+  },
+  {
+    "id": 17,
+    "brand_code": "月之暗面",
+    "brand_name": "月之暗面",
+    "model_name": "kimi-k3",
+    "series_name": "Kimi",
+    "cache_mode": "",
+    "context_len": "1M",
+    "pricing": [
+      {
+        "input_range": null,
+        "time_slot": null,
+        "input": 20.0,
+        "output": 100.0,
+        "cache_hit": 2.0,
+        "cache_storage": 20.0,
+        "cache_write_5min": 20.0,
+        "cache_write_1h": 40.0,
+        "note": null
+      }
+    ],
+    "promo": []
+  },
+  {
+    "id": 13,
+    "brand_code": "deepseek",
+    "brand_name": "deepseek",
+    "model_name": "deepseek-v4-pro",
+    "series_name": "DeepSeek",
+    "cache_mode": "",
+    "context_len": "1M",
+    "pricing": [
+      {
+        "input_range": null,
+        "time_slot": "闲时",
+        "input": 4.5,
+        "output": 13.5,
+        "cache_hit": 0.15,
+        "cache_storage": 0.0,
+        "cache_write_5min": 0.0,
+        "cache_write_1h": null,
+        "note": "缓存写入不计费"
+      },
+      {
+        "input_range": null,
+        "time_slot": "高峰",
+        "input": 9.0,
+        "output": 27.0,
+        "cache_hit": 0.3,
+        "cache_storage": 0.0,
+        "cache_write_5min": 0.0,
+        "cache_write_1h": null,
+        "note": "缓存写入不计费"
+      }
+    ],
+    "promo": []
+  },
+  {
+    "id": 14,
+    "brand_code": "deepseek",
+    "brand_name": "deepseek",
+    "model_name": "deepseek-flash",
+    "series_name": "DeepSeek",
+    "cache_mode": "",
+    "context_len": "1M",
+    "pricing": [
+      {
+        "input_range": null,
+        "time_slot": "闲时",
+        "input": 1.0,
+        "output": 4.0,
+        "cache_hit": 0.02,
+        "cache_storage": 0.0,
+        "cache_write_5min": 0.0,
+        "cache_write_1h": null,
+        "note": "缓存写入不计费"
+      },
+      {
+        "input_range": null,
+        "time_slot": "高峰",
+        "input": 2.0,
+        "output": 8.0,
+        "cache_hit": 0.04,
+        "cache_storage": 0.0,
+        "cache_write_5min": 0.0,
+        "cache_write_1h": null,
+        "note": "缓存写入不计费"
+      }
+    ],
+    "promo": []
+  },
+  {
+    "id": 20,
+    "brand_code": "阶跃星辰",
+    "brand_name": "阶跃星辰",
+    "model_name": "step-5-preview",
+    "series_name": "Step",
+    "cache_mode": "",
+    "context_len": "1M",
+    "pricing": [
+      {
+        "input_range": null,
+        "time_slot": null,
+        "input": 7.0,
+        "output": 20.0,
+        "cache_hit": 0.7,
+        "cache_storage": 0.0,
+        "cache_write_5min": 7.0,
+        "cache_write_1h": null,
+        "note": null
+      }
+    ],
+    "promo": []
+  },
+  {
+    "id": 21,
+    "brand_code": "阶跃星辰",
+    "brand_name": "阶跃星辰",
+    "model_name": "step-3.7-flash",
+    "series_name": "Step",
+    "cache_mode": "",
+    "context_len": "256k",
+    "pricing": [
+      {
+        "input_range": null,
+        "time_slot": null,
+        "input": 1.35,
+        "output": 8.1,
+        "cache_hit": 0.27,
+        "cache_storage": 0.0,
+        "cache_write_5min": 1.35,
+        "cache_write_1h": null,
+        "note": null
+      }
+    ],
+    "promo": []
+  },
+  {
+    "id": 22,
+    "brand_code": "阶跃星辰",
+    "brand_name": "阶跃星辰",
+    "model_name": "step-3.5-flash",
+    "series_name": "Step",
+    "cache_mode": "",
+    "context_len": "256k",
+    "pricing": [
+      {
+        "input_range": null,
+        "time_slot": null,
+        "input": 0.7,
+        "output": 2.1,
+        "cache_hit": 0.14,
+        "cache_storage": 0.0,
+        "cache_write_5min": 0.7,
+        "cache_write_1h": null,
+        "note": null
+      }
+    ],
+    "promo": []
+  },
+  {
+    "id": 23,
+    "brand_code": "minimax",
+    "brand_name": "minimax",
+    "model_name": "MiniMax-M3(标准)",
+    "series_name": "MiniMax",
+    "cache_mode": "",
+    "context_len": "1M",
+    "pricing": [
+      {
+        "input_range": "输入<=512k",
+        "time_slot": null,
+        "input": 2.1,
+        "output": 8.4,
+        "cache_hit": 0.42,
+        "cache_storage": 0.0,
+        "cache_write_5min": 2.1,
+        "cache_write_1h": null,
+        "note": "缓存存储不计费"
+      },
+      {
+        "input_range": "512k<输入",
+        "time_slot": null,
+        "input": 4.2,
+        "output": 16.8,
+        "cache_hit": 0.84,
+        "cache_storage": 0.0,
+        "cache_write_5min": 4.2,
+        "cache_write_1h": null,
+        "note": "缓存存储不计费"
+      }
+    ],
+    "promo": []
+  },
+  {
+    "id": 24,
+    "brand_code": "minimax",
+    "brand_name": "minimax",
+    "model_name": "MiniMax-M3(优先准入)",
+    "series_name": "MiniMax",
+    "cache_mode": "",
+    "context_len": "1M",
+    "pricing": [
+      {
+        "input_range": "输入<=512k",
+        "time_slot": null,
+        "input": 3.15,
+        "output": 12.6,
+        "cache_hit": 0.63,
+        "cache_storage": 0.0,
+        "cache_write_5min": 3.15,
+        "cache_write_1h": null,
+        "note": "缓存存储不计费"
+      },
+      {
+        "input_range": "512k<输入",
+        "time_slot": null,
+        "input": 6.3,
+        "output": 25.2,
+        "cache_hit": 1.26,
+        "cache_storage": 0.0,
+        "cache_write_5min": 6.3,
+        "cache_write_1h": null,
+        "note": "缓存存储不计费"
+      }
+    ],
+    "promo": []
+  },
+  {
+    "id": 25,
+    "brand_code": "minimax",
+    "brand_name": "minimax",
+    "model_name": "MiniMax-M3.1-Flash",
+    "series_name": "MiniMax",
+    "cache_mode": "",
+    "context_len": "1M",
+    "pricing": [
+      {
+        "input_range": null,
+        "time_slot": null,
+        "input": 1.0,
+        "output": 4.0,
+        "cache_hit": 0.1,
+        "cache_storage": 0.0,
+        "cache_write_5min": 1.0,
+        "cache_write_1h": null,
+        "note": "缓存存储不计费"
+      }
+    ],
+    "promo": []
+  },
+  {
+    "id": 18,
+    "brand_code": "腾讯",
+    "brand_name": "腾讯",
+    "model_name": "Hy4",
+    "series_name": "Hy",
+    "cache_mode": "",
+    "context_len": "256k",
+    "pricing": [
+      {
+        "input_range": null,
+        "time_slot": null,
+        "input": 6.0,
+        "output": 18.0,
+        "cache_hit": 0.3,
+        "cache_storage": 0.0,
+        "cache_write_5min": 0.0,
+        "cache_write_1h": null,
+        "note": "缓存写入不计费"
+      }
+    ],
+    "promo": []
+  },
+  {
+    "id": 19,
+    "brand_code": "腾讯",
+    "brand_name": "腾讯",
+    "model_name": "Hy4 Flash",
+    "series_name": "Hy",
+    "cache_mode": "",
+    "context_len": "256k",
+    "pricing": [
+      {
+        "input_range": null,
+        "time_slot": null,
+        "input": 0.5,
+        "output": 2.0,
+        "cache_hit": 0.02,
+        "cache_storage": 0.0,
+        "cache_write_5min": 0.0,
+        "cache_write_1h": null,
+        "note": "缓存写入不计费"
+      }
+    ],
+    "promo": []
+  }
+]

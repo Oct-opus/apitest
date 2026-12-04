@@ -1,0 +1,138 @@
+[
+  {
+    "id": 1,
+    "name": "智谱",
+    "code": "智谱",
+    "counts": {
+      "plans": 5,
+      "token_packages": 6,
+      "points_packages": 0,
+      "models": 3,
+      "promos": 0,
+      "coupons": 0
+    },
+    "price_range": {
+      "plan_month_min": 118.0,
+      "plan_month_max": 7176.0
+    }
+  },
+  {
+    "id": 2,
+    "name": "阿里",
+    "code": "阿里",
+    "counts": {
+      "plans": 7,
+      "token_packages": 0,
+      "points_packages": 0,
+      "models": 10,
+      "promos": 4,
+      "coupons": 6
+    },
+    "price_range": {
+      "plan_month_min": 39.0,
+      "plan_month_max": 1398.0
+    }
+  },
+  {
+    "id": 3,
+    "name": "字节",
+    "code": "字节",
+    "counts": {
+      "plans": 10,
+      "token_packages": 0,
+      "points_packages": 0,
+      "models": 2,
+      "promos": 0,
+      "coupons": 0
+    },
+    "price_range": {
+      "plan_month_min": 40.0,
+      "plan_month_max": 3000.0
+    }
+  },
+  {
+    "id": 4,
+    "name": "月之暗面",
+    "code": "月之暗面",
+    "counts": {
+      "plans": 6,
+      "token_packages": 0,
+      "points_packages": 0,
+      "models": 3,
+      "promos": 0,
+      "coupons": 0
+    },
+    "price_range": {
+      "plan_month_min": 49.0,
+      "plan_month_max": 1399.0
+    }
+  },
+  {
+    "id": 5,
+    "name": "deepseek",
+    "code": "deepseek",
+    "counts": {
+      "plans": 0,
+      "token_packages": 0,
+      "points_packages": 0,
+      "models": 2,
+      "promos": 0,
+      "coupons": 0
+    },
+    "price_range": {
+      "plan_month_min": null,
+      "plan_month_max": null
+    }
+  },
+  {
+    "id": 6,
+    "name": "阶跃星辰",
+    "code": "阶跃星辰",
+    "counts": {
+      "plans": 3,
+      "token_packages": 0,
+      "points_packages": 0,
+      "models": 3,
+      "promos": 0,
+      "coupons": 0
+    },
+    "price_range": {
+      "plan_month_min": 99.0,
+      "plan_month_max": 399.0
+    }
+  },
+  {
+    "id": 7,
+    "name": "minimax",
+    "code": "minimax",
+    "counts": {
+      "plans": 3,
+      "token_packages": 0,
+      "points_packages": 3,
+      "models": 3,
+      "promos": 0,
+      "coupons": 0
+    },
+    "price_range": {
+      "plan_month_min": 49.0,
+      "plan_month_max": 469.0
+    }
+  },
+  {
+    "id": 8,
+    "name": "腾讯",
+    "code": "腾讯",
+    "counts": {
+      "plans": 9,
+      "token_packages": 1,
+      "points_packages": 0,
+      "models": 2,
+      "promos": 0,
+      "coupons": 0
+    },
+    "price_range": {
+      "plan_month_min": 28.0,
+      "plan_month_max": 599.0
+    }
+  }
+]

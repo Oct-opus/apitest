@@ -1,0 +1,1383 @@
+[
+  {
+    "id": 1,
+    "brand_id": 1,
+    "brand_code": "智谱",
+    "brand_name": "智谱",
+    "plan_name": "Lite",
+    "plan_type": "personal",
+    "credits_period": "weekly",
+    "credits_value": 10000.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": null,
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 118.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "quarter",
+        "list": 283.2,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "year",
+        "list": 991.2,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "brand_id": 1,
+    "brand_code": "智谱",
+    "brand_name": "智谱",
+    "plan_name": "Pro",
+    "plan_type": "personal",
+    "credits_period": "weekly",
+    "credits_value": 60000.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": null,
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 538.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "quarter",
+        "list": 1291.2,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "year",
+        "list": 4519.2,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "brand_id": 1,
+    "brand_code": "智谱",
+    "brand_name": "智谱",
+    "plan_name": "Max",
+    "plan_type": "personal",
+    "credits_period": "weekly",
+    "credits_value": 140000.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": null,
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 1078.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "quarter",
+        "list": 2587.2,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "year",
+        "list": 9055.2,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "brand_id": 1,
+    "brand_code": "智谱",
+    "brand_name": "智谱",
+    "plan_name": "标准坐席",
+    "plan_type": "team",
+    "credits_period": "weekly",
+    "credits_value": 66000.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": 2,
+    "remark": "2 座起售",
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 598.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "year",
+        "list": 538.2,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "brand_id": 1,
+    "brand_code": "智谱",
+    "brand_name": "智谱",
+    "plan_name": "高级坐席",
+    "plan_type": "team",
+    "credits_period": "weekly",
+    "credits_value": 155000.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": 2,
+    "remark": "2 座起售",
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 7176.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "year",
+        "list": 6458.4,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "brand_id": 2,
+    "brand_code": "阿里",
+    "brand_name": "阿里",
+    "plan_name": "Lite 套餐",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": 20000.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": null,
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 39.0,
+        "promo": 19.5,
+        "promo_label": null,
+        "promo_end": "2026-12-31"
+      },
+      {
+        "cycle": "quarter",
+        "list": 117.0,
+        "promo": 110.0,
+        "promo_label": null,
+        "promo_end": "2026-12-31"
+      },
+      {
+        "cycle": "year",
+        "list": 468.0,
+        "promo": 420.0,
+        "promo_label": null,
+        "promo_end": "2026-12-31"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "brand_id": 2,
+    "brand_code": "阿里",
+    "brand_name": "阿里",
+    "plan_name": "Essential 套餐",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": 45000.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": null,
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 79.0,
+        "promo": 39.5,
+        "promo_label": null,
+        "promo_end": "2026-12-31"
+      },
+      {
+        "cycle": "quarter",
+        "list": 237.0,
+        "promo": 220.0,
+        "promo_label": null,
+        "promo_end": "2026-12-31"
+      },
+      {
+        "cycle": "year",
+        "list": 860.0,
+        "promo": 860.0,
+        "promo_label": null,
+        "promo_end": "2026-12-31"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "brand_id": 2,
+    "brand_code": "阿里",
+    "brand_name": "阿里",
+    "plan_name": "Standard 套餐",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": 80000.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": null,
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 139.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": "2026-12-31"
+      },
+      {
+        "cycle": "quarter",
+        "list": 417.0,
+        "promo": 396.0,
+        "promo_label": null,
+        "promo_end": "2026-12-31"
+      },
+      {
+        "cycle": "year",
+        "list": 1510.0,
+        "promo": 1510.0,
+        "promo_label": null,
+        "promo_end": "2026-12-31"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "brand_id": 2,
+    "brand_code": "阿里",
+    "brand_name": "阿里",
+    "plan_name": "Pro 套餐",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": 200000.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": null,
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 312.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "quarter",
+        "list": 900.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "year",
+        "list": 3550.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "brand_id": 2,
+    "brand_code": "阿里",
+    "brand_name": "阿里",
+    "plan_name": "标准坐席",
+    "plan_type": "team",
+    "credits_period": "monthly",
+    "credits_value": 25000.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": null,
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 198.0,
+        "promo": 150.0,
+        "promo_label": null,
+        "promo_end": "2026-12-31"
+      },
+      {
+        "cycle": "quarter",
+        "list": 594.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": "2026-12-31"
+      },
+      {
+        "cycle": "year",
+        "list": 2376.0,
+        "promo": 1800.0,
+        "promo_label": null,
+        "promo_end": "2026-12-31"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "brand_id": 2,
+    "brand_code": "阿里",
+    "brand_name": "阿里",
+    "plan_name": "高级坐席",
+    "plan_type": "team",
+    "credits_period": "monthly",
+    "credits_value": 100000.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": null,
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 698.0,
+        "promo": 550.0,
+        "promo_label": null,
+        "promo_end": "2026-12-31"
+      },
+      {
+        "cycle": "quarter",
+        "list": 2094.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": "2026-12-31"
+      },
+      {
+        "cycle": "year",
+        "list": 8376.0,
+        "promo": 6600.0,
+        "promo_label": null,
+        "promo_end": "2026-12-31"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "brand_id": 2,
+    "brand_code": "阿里",
+    "brand_name": "阿里",
+    "plan_name": "尊享坐席",
+    "plan_type": "team",
+    "credits_period": "monthly",
+    "credits_value": 250000.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": null,
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 1398.0,
+        "promo": 1298.0,
+        "promo_label": null,
+        "promo_end": "2026-12-31"
+      },
+      {
+        "cycle": "quarter",
+        "list": 4194.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": "2026-12-31"
+      },
+      {
+        "cycle": "year",
+        "list": 16776.0,
+        "promo": 15576.0,
+        "promo_label": null,
+        "promo_end": "2026-12-31"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "brand_id": 3,
+    "brand_code": "字节",
+    "brand_name": "字节",
+    "plan_name": "Small agent plan",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": 20000.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": "月折扣第三个月起原价",
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 40.0,
+        "promo": 9.9,
+        "promo_label": "月折扣第三个月起原价",
+        "promo_end": "2027-03-31"
+      },
+      {
+        "cycle": "quarter",
+        "list": 120.0,
+        "promo": 59.8,
+        "promo_label": null,
+        "promo_end": "2027-03-31"
+      },
+      {
+        "cycle": "year",
+        "list": 480.0,
+        "promo": 419.8,
+        "promo_label": null,
+        "promo_end": "2027-03-31"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "brand_id": 3,
+    "brand_code": "字节",
+    "brand_name": "字节",
+    "plan_name": "Medium agent plan",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": 100000.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": "月折扣第三个月起原价",
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 200.0,
+        "promo": 49.9,
+        "promo_label": "月折扣第三个月起原价",
+        "promo_end": "2027-03-31"
+      },
+      {
+        "cycle": "quarter",
+        "list": 600.0,
+        "promo": 299.8,
+        "promo_label": null,
+        "promo_end": "2027-03-31"
+      },
+      {
+        "cycle": "year",
+        "list": 2400.0,
+        "promo": 2099.8,
+        "promo_label": null,
+        "promo_end": "2027-03-31"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "brand_id": 3,
+    "brand_code": "字节",
+    "brand_name": "字节",
+    "plan_name": "Large agent plan",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": 250000.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": null,
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 500.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": "2027-03-31"
+      },
+      {
+        "cycle": "quarter",
+        "list": 1500.0,
+        "promo": 1455.0,
+        "promo_label": null,
+        "promo_end": "2027-03-31"
+      },
+      {
+        "cycle": "year",
+        "list": 6000.0,
+        "promo": 5700.0,
+        "promo_label": null,
+        "promo_end": "2027-03-31"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "brand_id": 3,
+    "brand_code": "字节",
+    "brand_name": "字节",
+    "plan_name": "Max agent plan",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": 500000.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": null,
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 1000.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": "2027-03-31"
+      },
+      {
+        "cycle": "quarter",
+        "list": 3000.0,
+        "promo": 2910.0,
+        "promo_label": null,
+        "promo_end": "2027-03-31"
+      },
+      {
+        "cycle": "year",
+        "list": 12000.0,
+        "promo": 11400.0,
+        "promo_label": null,
+        "promo_end": "2027-03-31"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "brand_id": 3,
+    "brand_code": "字节",
+    "brand_name": "字节",
+    "plan_name": "Lite coding plan",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": null,
+    "credits_unit": "requests",
+    "credits_text": "最多约1200次请求/5h；最多约9000次请求/w；最多约18000次请求/mon",
+    "min_seats": null,
+    "remark": null,
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 40.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": "2027-03-31"
+      },
+      {
+        "cycle": "quarter",
+        "list": 120.0,
+        "promo": 116.4,
+        "promo_label": null,
+        "promo_end": "2027-03-31"
+      },
+      {
+        "cycle": "year",
+        "list": 480.0,
+        "promo": 456.0,
+        "promo_label": null,
+        "promo_end": "2027-03-31"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "brand_id": 3,
+    "brand_code": "字节",
+    "brand_name": "字节",
+    "plan_name": "Pro coding plan",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": null,
+    "credits_unit": "requests",
+    "credits_text": "最多约6000次请求/5h；最多约45000次请求/w；最多约90000次请求/mon",
+    "min_seats": null,
+    "remark": null,
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 200.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": "2027-03-31"
+      },
+      {
+        "cycle": "quarter",
+        "list": 600.0,
+        "promo": 582.0,
+        "promo_label": null,
+        "promo_end": "2027-03-31"
+      },
+      {
+        "cycle": "year",
+        "list": 2400.0,
+        "promo": 2280.0,
+        "promo_label": null,
+        "promo_end": "2027-03-31"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "brand_id": 3,
+    "brand_code": "字节",
+    "brand_name": "字节",
+    "plan_name": "Agent Plan Team Small",
+    "plan_type": "team",
+    "credits_period": "monthly",
+    "credits_value": 40000.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": 2,
+    "remark": "2 座起售",
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 120.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "quarter",
+        "list": 360.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "year",
+        "list": 1440.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "brand_id": 3,
+    "brand_code": "字节",
+    "brand_name": "字节",
+    "plan_name": "Agent Plan Team Medium",
+    "plan_type": "team",
+    "credits_period": "monthly",
+    "credits_value": 200000.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": 2,
+    "remark": "2 座起售",
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 600.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "quarter",
+        "list": 1800.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "year",
+        "list": 7200.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "brand_id": 3,
+    "brand_code": "字节",
+    "brand_name": "字节",
+    "plan_name": "Agent Plan Team Large",
+    "plan_type": "team",
+    "credits_period": "monthly",
+    "credits_value": 500000.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": 2,
+    "remark": "2 座起售",
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 1500.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "quarter",
+        "list": 4500.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "year",
+        "list": 18000.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "brand_id": 3,
+    "brand_code": "字节",
+    "brand_name": "字节",
+    "plan_name": "Agent Plan Team Max",
+    "plan_type": "team",
+    "credits_period": "monthly",
+    "credits_value": 1000000.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": 2,
+    "remark": "2 座起售",
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 3000.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "quarter",
+        "list": 9000.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "year",
+        "list": 36000.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "brand_id": 4,
+    "brand_code": "月之暗面",
+    "brand_name": "月之暗面",
+    "plan_name": "Go",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": 1.0,
+    "credits_unit": "倍Agent额度",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": "额度无法与积分、人民币粗略换算，官方无明确说明",
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 49.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "year",
+        "list": 588.0,
+        "promo": 468.0,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "brand_id": 4,
+    "brand_code": "月之暗面",
+    "brand_name": "月之暗面",
+    "plan_name": "Plus",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": 2.0,
+    "credits_unit": "倍Agent额度",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": "额度无法与积分、人民币粗略换算，官方无明确说明",
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 99.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "year",
+        "list": 1188.0,
+        "promo": 948.0,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "brand_id": 4,
+    "brand_code": "月之暗面",
+    "brand_name": "月之暗面",
+    "plan_name": "Pro",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": 4.0,
+    "credits_unit": "倍Agent额度",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": "额度无法与积分、人民币粗略换算，官方无明确说明",
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 199.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "year",
+        "list": 2388.0,
+        "promo": 1908.0,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "brand_id": 4,
+    "brand_code": "月之暗面",
+    "brand_name": "月之暗面",
+    "plan_name": "Max",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": 14.0,
+    "credits_unit": "倍Agent额度",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": "额度无法与积分、人民币粗略换算，官方无明确说明",
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 699.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "year",
+        "list": 8388.0,
+        "promo": 6708.0,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "brand_id": 4,
+    "brand_code": "月之暗面",
+    "brand_name": "月之暗面",
+    "plan_name": "Ultra",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": 28.0,
+    "credits_unit": "倍Agent额度",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": "额度无法与积分、人民币粗略换算，官方无明确说明",
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 1399.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "year",
+        "list": 16788.0,
+        "promo": 13428.0,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "brand_id": 4,
+    "brand_code": "月之暗面",
+    "brand_name": "月之暗面",
+    "plan_name": "Kimi Business",
+    "plan_type": "team",
+    "credits_period": null,
+    "credits_value": null,
+    "credits_unit": null,
+    "credits_text": null,
+    "min_seats": 2,
+    "remark": "2 座起售",
+    "prices": [
+      {
+        "cycle": "year",
+        "list": 4200.0,
+        "promo": 4200.0,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "brand_id": 6,
+    "brand_code": "阶跃星辰",
+    "brand_name": "阶跃星辰",
+    "plan_name": "plus",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": 1600000000.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": "1m积分折合1人民币",
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 99.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "quarter",
+        "list": 269.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "year",
+        "list": 936.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "brand_id": 6,
+    "brand_code": "阶跃星辰",
+    "brand_name": "阶跃星辰",
+    "plan_name": "pro",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": 8000000000.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": "1m积分折合1人民币",
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 199.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "quarter",
+        "list": 539.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "year",
+        "list": 1860.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "brand_id": 6,
+    "brand_code": "阶跃星辰",
+    "brand_name": "阶跃星辰",
+    "plan_name": "max",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": 20000000000.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": "1m积分折合1人民币",
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 399.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "quarter",
+        "list": 1129.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      },
+      {
+        "cycle": "year",
+        "list": 4266.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "brand_id": 7,
+    "brand_code": "minimax",
+    "brand_name": "minimax",
+    "plan_name": "M Plan Go",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": 1.0,
+    "credits_unit": "倍Agent额度",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": "优惠仅限首月",
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 49.0,
+        "promo": 24.5,
+        "promo_label": "优惠仅限首月",
+        "promo_end": null
+      },
+      {
+        "cycle": "year",
+        "list": 490.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "brand_id": 7,
+    "brand_code": "minimax",
+    "brand_name": "minimax",
+    "plan_name": "M Plan Explore",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": 3.0,
+    "credits_unit": "倍Agent额度",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": "优惠仅限首月",
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 119.0,
+        "promo": 59.5,
+        "promo_label": "优惠仅限首月",
+        "promo_end": null
+      },
+      {
+        "cycle": "year",
+        "list": 1190.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "brand_id": 7,
+    "brand_code": "minimax",
+    "brand_name": "minimax",
+    "plan_name": "M Plan Build",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": 12.0,
+    "credits_unit": "倍Agent额度",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": "优惠仅限首月",
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 469.0,
+        "promo": 234.5,
+        "promo_label": "优惠仅限首月",
+        "promo_end": null
+      },
+      {
+        "cycle": "year",
+        "list": 4690.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "brand_id": 8,
+    "brand_code": "腾讯",
+    "brand_name": "腾讯",
+    "plan_name": "通用 Token Plan – Lite",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": 780.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": "约 70 轮问答；不可用于 API 调用",
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 39.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "brand_id": 8,
+    "brand_code": "腾讯",
+    "brand_name": "腾讯",
+    "plan_name": "通用 Token Plan – Standard",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": 1980.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": "约 200 轮问答；不可用于 API 调用",
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 99.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "brand_id": 8,
+    "brand_code": "腾讯",
+    "brand_name": "腾讯",
+    "plan_name": "通用 Token Plan – Pro",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": 5980.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": "高频开发；不可用于 API 调用",
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 299.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "brand_id": 8,
+    "brand_code": "腾讯",
+    "brand_name": "腾讯",
+    "plan_name": "通用 Token Plan – Max",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": 11980.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": "重度开发；不可用于 API 调用",
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 599.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "brand_id": 8,
+    "brand_code": "腾讯",
+    "brand_name": "腾讯",
+    "plan_name": "Hy Token Plan – Lite",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": 560.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": "仅混元系模型；不可用于 API 调用",
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 28.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "brand_id": 8,
+    "brand_code": "腾讯",
+    "brand_name": "腾讯",
+    "plan_name": "Hy Token Plan – Standard",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": 1560.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": "仅混元系模型；不可用于 API 调用",
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 78.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "brand_id": 8,
+    "brand_code": "腾讯",
+    "brand_name": "腾讯",
+    "plan_name": "Hy Token Plan – Pro",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": 4760.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": "仅混元系模型；不可用于 API 调用",
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 238.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "brand_id": 8,
+    "brand_code": "腾讯",
+    "brand_name": "腾讯",
+    "plan_name": "Hy Token Plan – Max",
+    "plan_type": "personal",
+    "credits_period": "monthly",
+    "credits_value": 9360.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": "仅混元系模型；不可用于 API 调用",
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 468.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "brand_id": 8,
+    "brand_code": "腾讯",
+    "brand_name": "腾讯",
+    "plan_name": "企业版专业套餐",
+    "plan_type": "enterprise",
+    "credits_period": null,
+    "credits_value": 50000.0,
+    "credits_unit": "credits",
+    "credits_text": null,
+    "min_seats": null,
+    "remark": "可自定义；>=50000 取下限 50000，>=500 取下限 500",
+    "prices": [
+      {
+        "cycle": "month",
+        "list": 500.0,
+        "promo": null,
+        "promo_label": null,
+        "promo_end": null
+      }
+    ]
+  }
+]
